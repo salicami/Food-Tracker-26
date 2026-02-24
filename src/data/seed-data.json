@@ -1,0 +1,1122 @@
+{
+  "products": [
+    { "name": "Pechuga de pollo", "category": "proteína", "unit": "kg", "currentStock": 30, "minStock": 10, "cost": 15000 },
+    { "name": "Carne de res (lomo)", "category": "proteína", "unit": "kg", "currentStock": 20, "minStock": 8, "cost": 28000 },
+    { "name": "Carne molida", "category": "proteína", "unit": "kg", "currentStock": 15, "minStock": 5, "cost": 18000 },
+    { "name": "Costilla de cerdo", "category": "proteína", "unit": "kg", "currentStock": 12, "minStock": 5, "cost": 16000 },
+    { "name": "Chicharrón", "category": "proteína", "unit": "kg", "currentStock": 8, "minStock": 3, "cost": 14000 },
+    { "name": "Chorizo antioqueño", "category": "proteína", "unit": "kg", "currentStock": 10, "minStock": 4, "cost": 16000 },
+    { "name": "Pescado tilapia", "category": "proteína", "unit": "kg", "currentStock": 12, "minStock": 5, "cost": 18000 },
+    { "name": "Trucha arcoíris", "category": "proteína", "unit": "kg", "currentStock": 8, "minStock": 3, "cost": 22000 },
+    { "name": "Camarones", "category": "proteína", "unit": "kg", "currentStock": 5, "minStock": 2, "cost": 38000 },
+    { "name": "Huevos", "category": "proteína", "unit": "unidad", "currentStock": 200, "minStock": 60, "cost": 600 },
+    { "name": "Tocino", "category": "proteína", "unit": "kg", "currentStock": 5, "minStock": 2, "cost": 20000 },
+    { "name": "Morcilla", "category": "proteína", "unit": "kg", "currentStock": 4, "minStock": 2, "cost": 12000 },
+    { "name": "Arroz blanco", "category": "grano", "unit": "kg", "currentStock": 60, "minStock": 25, "cost": 3500 },
+    { "name": "Arroz integral", "category": "grano", "unit": "kg", "currentStock": 10, "minStock": 5, "cost": 5000 },
+    { "name": "Lentejas", "category": "grano", "unit": "kg", "currentStock": 15, "minStock": 5, "cost": 5000 },
+    { "name": "Fríjoles rojos", "category": "grano", "unit": "kg", "currentStock": 20, "minStock": 8, "cost": 6000 },
+    { "name": "Fríjoles blancos", "category": "grano", "unit": "kg", "currentStock": 8, "minStock": 3, "cost": 7000 },
+    { "name": "Garbanzos", "category": "grano", "unit": "kg", "currentStock": 6, "minStock": 3, "cost": 8000 },
+    { "name": "Pasta espagueti", "category": "grano", "unit": "kg", "currentStock": 12, "minStock": 5, "cost": 4500 },
+    { "name": "Pasta fusilli", "category": "grano", "unit": "kg", "currentStock": 8, "minStock": 3, "cost": 4500 },
+    { "name": "Harina de trigo", "category": "grano", "unit": "kg", "currentStock": 15, "minStock": 5, "cost": 3000 },
+    { "name": "Harina de maíz", "category": "grano", "unit": "kg", "currentStock": 10, "minStock": 5, "cost": 3500 },
+    { "name": "Avena en hojuelas", "category": "grano", "unit": "kg", "currentStock": 8, "minStock": 3, "cost": 4000 },
+    { "name": "Papa criolla", "category": "vegetal", "unit": "kg", "currentStock": 35, "minStock": 15, "cost": 4000 },
+    { "name": "Papa pastusa", "category": "vegetal", "unit": "kg", "currentStock": 30, "minStock": 15, "cost": 3000 },
+    { "name": "Yuca", "category": "vegetal", "unit": "kg", "currentStock": 20, "minStock": 8, "cost": 3500 },
+    { "name": "Plátano verde", "category": "vegetal", "unit": "kg", "currentStock": 25, "minStock": 10, "cost": 2000 },
+    { "name": "Plátano maduro", "category": "vegetal", "unit": "kg", "currentStock": 20, "minStock": 10, "cost": 2500 },
+    { "name": "Tomate", "category": "vegetal", "unit": "kg", "currentStock": 15, "minStock": 5, "cost": 3000 },
+    { "name": "Cebolla cabezona", "category": "vegetal", "unit": "kg", "currentStock": 15, "minStock": 5, "cost": 2500 },
+    { "name": "Cebolla larga", "category": "vegetal", "unit": "kg", "currentStock": 8, "minStock": 3, "cost": 3000 },
+    { "name": "Zanahoria", "category": "vegetal", "unit": "kg", "currentStock": 12, "minStock": 5, "cost": 2000 },
+    { "name": "Pimentón rojo", "category": "vegetal", "unit": "kg", "currentStock": 8, "minStock": 3, "cost": 4000 },
+    { "name": "Pimentón verde", "category": "vegetal", "unit": "kg", "currentStock": 6, "minStock": 3, "cost": 3500 },
+    { "name": "Aguacate", "category": "vegetal", "unit": "unidad", "currentStock": 30, "minStock": 10, "cost": 3000 },
+    { "name": "Lechuga crespa", "category": "vegetal", "unit": "unidad", "currentStock": 15, "minStock": 5, "cost": 2000 },
+    { "name": "Mazorca", "category": "vegetal", "unit": "unidad", "currentStock": 30, "minStock": 10, "cost": 1500 },
+    { "name": "Arveja verde", "category": "vegetal", "unit": "kg", "currentStock": 8, "minStock": 3, "cost": 5000 },
+    { "name": "Habichuela", "category": "vegetal", "unit": "kg", "currentStock": 6, "minStock": 3, "cost": 4000 },
+    { "name": "Ahuyama", "category": "vegetal", "unit": "kg", "currentStock": 10, "minStock": 4, "cost": 2500 },
+    { "name": "Cilantro", "category": "vegetal", "unit": "unidad", "currentStock": 20, "minStock": 8, "cost": 1000 },
+    { "name": "Ajo", "category": "vegetal", "unit": "kg", "currentStock": 3, "minStock": 1, "cost": 12000 },
+    { "name": "Limón", "category": "vegetal", "unit": "kg", "currentStock": 8, "minStock": 3, "cost": 3000 },
+    { "name": "Guineo (banano verde)", "category": "vegetal", "unit": "kg", "currentStock": 10, "minStock": 5, "cost": 2000 },
+    { "name": "Leche entera", "category": "lácteo", "unit": "litro", "currentStock": 50, "minStock": 20, "cost": 3200 },
+    { "name": "Queso campesino", "category": "lácteo", "unit": "kg", "currentStock": 8, "minStock": 3, "cost": 14000 },
+    { "name": "Queso doble crema", "category": "lácteo", "unit": "kg", "currentStock": 5, "minStock": 2, "cost": 16000 },
+    { "name": "Queso parmesano", "category": "lácteo", "unit": "kg", "currentStock": 3, "minStock": 1, "cost": 35000 },
+    { "name": "Crema de leche", "category": "lácteo", "unit": "litro", "currentStock": 8, "minStock": 3, "cost": 6000 },
+    { "name": "Mantequilla", "category": "lácteo", "unit": "kg", "currentStock": 5, "minStock": 2, "cost": 12000 },
+    { "name": "Aceite vegetal", "category": "otro", "unit": "litro", "currentStock": 20, "minStock": 8, "cost": 8000 },
+    { "name": "Aceite de oliva", "category": "otro", "unit": "litro", "currentStock": 5, "minStock": 2, "cost": 25000 },
+    { "name": "Sal", "category": "otro", "unit": "kg", "currentStock": 10, "minStock": 3, "cost": 1500 },
+    { "name": "Azúcar", "category": "otro", "unit": "kg", "currentStock": 10, "minStock": 3, "cost": 3000 },
+    { "name": "Panela", "category": "otro", "unit": "unidad", "currentStock": 15, "minStock": 5, "cost": 4000 },
+    { "name": "Comino", "category": "otro", "unit": "kg", "currentStock": 2, "minStock": 1, "cost": 25000 },
+    { "name": "Color (achiote)", "category": "otro", "unit": "kg", "currentStock": 2, "minStock": 1, "cost": 18000 },
+    { "name": "Pimienta negra", "category": "otro", "unit": "kg", "currentStock": 1, "minStock": 0.5, "cost": 30000 },
+    { "name": "Salsa de tomate", "category": "otro", "unit": "litro", "currentStock": 8, "minStock": 3, "cost": 5000 },
+    { "name": "Vinagre", "category": "otro", "unit": "litro", "currentStock": 5, "minStock": 2, "cost": 3500 },
+    { "name": "Caldo de gallina (cubos)", "category": "otro", "unit": "unidad", "currentStock": 50, "minStock": 20, "cost": 500 },
+    { "name": "Hogao (refrito base)", "category": "otro", "unit": "kg", "currentStock": 5, "minStock": 2, "cost": 8000 },
+    { "name": "Leche de coco", "category": "otro", "unit": "litro", "currentStock": 6, "minStock": 2, "cost": 8000 },
+    { "name": "Chocolate de mesa", "category": "otro", "unit": "unidad", "currentStock": 20, "minStock": 8, "cost": 3000 },
+    { "name": "Café molido", "category": "otro", "unit": "kg", "currentStock": 5, "minStock": 2, "cost": 20000 }
+  ],
+  "menus": [
+    {
+      "name": "Bandeja Paisa",
+      "servings": 30,
+      "ingredients": [
+        { "product": "Fríjoles rojos", "qtyPerServing": 0.1 },
+        { "product": "Arroz blanco", "qtyPerServing": 0.15 },
+        { "product": "Carne molida", "qtyPerServing": 0.1 },
+        { "product": "Chicharrón", "qtyPerServing": 0.06 },
+        { "product": "Chorizo antioqueño", "qtyPerServing": 0.08 },
+        { "product": "Huevos", "qtyPerServing": 1 },
+        { "product": "Plátano maduro", "qtyPerServing": 0.08 },
+        { "product": "Aguacate", "qtyPerServing": 0.5 },
+        { "product": "Harina de maíz", "qtyPerServing": 0.05 }
+      ],
+      "recipe": [
+        "Remojar los fríjoles rojos desde la noche anterior. Cocinar con agua, sal y cebolla larga hasta que estén blandos (aprox. 1.5 horas). Espesar con hogao.",
+        "Preparar el arroz blanco: lavar, sofreír con ajo y aceite, agregar agua (proporción 1:1.5), cocinar a fuego bajo 20 minutos.",
+        "Sazonar la carne molida con comino, ajo, sal y pimienta. Sofreír en sartén con hogao hasta dorar.",
+        "Freír el chicharrón en aceite caliente hasta que esté crujiente. Reservar sobre papel absorbente.",
+        "Asar los chorizos en parrilla o sartén hasta dorar por todos los lados.",
+        "Freír los huevos uno a uno en aceite suficiente, con bordes crujientes.",
+        "Cortar el plátano maduro en tajadas diagonales y freír hasta dorar.",
+        "Preparar arepas con harina de maíz, sal y agua. Formar discos y asar en plancha.",
+        "Cortar aguacate en mitades. Servir todo en plato grande tipo bandeja."
+      ]
+    },
+    {
+      "name": "Ajiaco Santafereño",
+      "servings": 30,
+      "ingredients": [
+        { "product": "Pechuga de pollo", "qtyPerServing": 0.15 },
+        { "product": "Papa criolla", "qtyPerServing": 0.1 },
+        { "product": "Papa pastusa", "qtyPerServing": 0.1 },
+        { "product": "Mazorca", "qtyPerServing": 0.5 },
+        { "product": "Crema de leche", "qtyPerServing": 0.03 },
+        { "product": "Vinagre", "qtyPerServing": 0.01 },
+        { "product": "Cilantro", "qtyPerServing": 0.1 },
+        { "product": "Aguacate", "qtyPerServing": 0.5 }
+      ],
+      "recipe": [
+        "Cocinar las pechugas de pollo enteras en agua con cebolla larga, ajo y cilantro. Reservar el caldo.",
+        "Desmechar el pollo en tiras. Reservar.",
+        "Pelar y cortar las papas: la criolla en trozos pequeños (se deshará para espesar) y la pastusa en cubos medianos.",
+        "Cortar las mazorcas en rodajas de 3 cm.",
+        "En el caldo, agregar las papas y mazorcas. Cocinar a fuego medio 30 minutos hasta que la papa criolla se deshaga.",
+        "Agregar el pollo desmechado. Verificar sal y sazón.",
+        "Servir caliente con crema de leche, alcaparras y aguacate cortado como acompañantes separados."
+      ]
+    },
+    {
+      "name": "Sancocho de Gallina",
+      "servings": 30,
+      "ingredients": [
+        { "product": "Pechuga de pollo", "qtyPerServing": 0.15 },
+        { "product": "Yuca", "qtyPerServing": 0.1 },
+        { "product": "Plátano verde", "qtyPerServing": 0.1 },
+        { "product": "Papa pastusa", "qtyPerServing": 0.1 },
+        { "product": "Mazorca", "qtyPerServing": 0.5 },
+        { "product": "Cilantro", "qtyPerServing": 0.1 },
+        { "product": "Cebolla larga", "qtyPerServing": 0.02 },
+        { "product": "Arroz blanco", "qtyPerServing": 0.12 }
+      ],
+      "recipe": [
+        "Cortar el pollo en presas. Llevar a ebullición en olla grande con suficiente agua, cebolla larga y ajo.",
+        "Espumar el caldo. Agregar la yuca pelada en trozos y el plátano verde en rodajas gruesas.",
+        "Tras 15 minutos, agregar las papas peladas en cuartos y las mazorcas en rodajas.",
+        "Cocinar a fuego medio 40 minutos hasta que todas las verduras estén tiernas.",
+        "Rectificar sal. Agregar cilantro picado al final.",
+        "Servir el sancocho con arroz blanco aparte y ají al gusto."
+      ]
+    },
+    {
+      "name": "Arroz con Pollo",
+      "servings": 30,
+      "ingredients": [
+        { "product": "Pechuga de pollo", "qtyPerServing": 0.15 },
+        { "product": "Arroz blanco", "qtyPerServing": 0.15 },
+        { "product": "Zanahoria", "qtyPerServing": 0.03 },
+        { "product": "Arveja verde", "qtyPerServing": 0.03 },
+        { "product": "Pimentón rojo", "qtyPerServing": 0.02 },
+        { "product": "Cebolla cabezona", "qtyPerServing": 0.03 },
+        { "product": "Color (achiote)", "qtyPerServing": 0.002 },
+        { "product": "Caldo de gallina (cubos)", "qtyPerServing": 0.5 }
+      ],
+      "recipe": [
+        "Cocinar el pollo en agua con sal, cebolla y ajo. Desmechar y reservar el caldo.",
+        "Sofreír en aceite con color: cebolla, pimentón y zanahoria picados en cubitos.",
+        "Agregar el arroz lavado y sofreír 2 minutos con las verduras.",
+        "Añadir el caldo del pollo caliente (proporción 1:1.8 con el arroz). Agregar cubos de caldo de gallina.",
+        "Incorporar arvejas y pollo desmechado. Tapar y cocinar a fuego bajo 20 minutos.",
+        "Dejar reposar 5 minutos tapado antes de servir. Decorar con cilantro."
+      ]
+    },
+    {
+      "name": "Sudado de Res",
+      "servings": 30,
+      "ingredients": [
+        { "product": "Carne de res (lomo)", "qtyPerServing": 0.15 },
+        { "product": "Papa pastusa", "qtyPerServing": 0.1 },
+        { "product": "Tomate", "qtyPerServing": 0.05 },
+        { "product": "Cebolla cabezona", "qtyPerServing": 0.03 },
+        { "product": "Comino", "qtyPerServing": 0.001 },
+        { "product": "Arroz blanco", "qtyPerServing": 0.12 },
+        { "product": "Cilantro", "qtyPerServing": 0.1 }
+      ],
+      "recipe": [
+        "Cortar la carne en trozos medianos. Sazonar con sal, comino y pimienta.",
+        "Preparar guiso: sofreír cebolla, tomate picado y ajo en aceite hasta que reduzca.",
+        "Colocar la carne en una olla, cubrir con el guiso. Agregar un poco de agua.",
+        "Tapar y cocinar a fuego bajo 45 minutos. Agregar las papas peladas en cuartos.",
+        "Cocinar 20 minutos más hasta que la papa esté tierna y la salsa espese.",
+        "Finalizar con cilantro picado. Servir con arroz blanco."
+      ]
+    },
+    {
+      "name": "Cazuela de Fríjoles",
+      "servings": 30,
+      "ingredients": [
+        { "product": "Fríjoles rojos", "qtyPerServing": 0.12 },
+        { "product": "Costilla de cerdo", "qtyPerServing": 0.1 },
+        { "product": "Plátano verde", "qtyPerServing": 0.08 },
+        { "product": "Zanahoria", "qtyPerServing": 0.03 },
+        { "product": "Hogao (refrito base)", "qtyPerServing": 0.03 },
+        { "product": "Comino", "qtyPerServing": 0.001 },
+        { "product": "Arroz blanco", "qtyPerServing": 0.12 }
+      ],
+      "recipe": [
+        "Remojar los fríjoles desde la noche anterior. Escurrir y poner a cocinar en agua limpia.",
+        "Agregar las costillas de cerdo cortadas en trozos al caldo de los fríjoles.",
+        "Cocinar a presión 45 minutos o en olla normal 2 horas.",
+        "Aparte, preparar hogao con tomate, cebolla, ajo y comino.",
+        "Agregar hogao, zanahoria en rodajas y plátano verde en trozos a los fríjoles.",
+        "Cocinar 20 minutos más hasta que espese. Servir con arroz blanco."
+      ]
+    },
+    {
+      "name": "Lomo de Cerdo al Horno",
+      "servings": 30,
+      "ingredients": [
+        { "product": "Costilla de cerdo", "qtyPerServing": 0.18 },
+        { "product": "Papa criolla", "qtyPerServing": 0.1 },
+        { "product": "Cebolla cabezona", "qtyPerServing": 0.04 },
+        { "product": "Ajo", "qtyPerServing": 0.005 },
+        { "product": "Sal", "qtyPerServing": 0.003 },
+        { "product": "Arroz blanco", "qtyPerServing": 0.12 },
+        { "product": "Lechuga crespa", "qtyPerServing": 0.1 }
+      ],
+      "recipe": [
+        "Marinar el cerdo con ajo molido, sal, pimienta, comino y un toque de panela rallada. Reposar 2 horas.",
+        "Precalentar horno a 180°C. Sellar la carne en sartén caliente por todos los lados.",
+        "Colocar en bandeja de horno con cebolla en rodajas. Hornear cubierto 1 hora.",
+        "Destapar, agregar papas criollas alrededor. Hornear 30 minutos más.",
+        "Dejar reposar 10 minutos antes de cortar en rodajas.",
+        "Servir con arroz blanco y ensalada de lechuga."
+      ]
+    },
+    {
+      "name": "Mojarra Frita",
+      "servings": 30,
+      "ingredients": [
+        { "product": "Pescado tilapia", "qtyPerServing": 0.25 },
+        { "product": "Limón", "qtyPerServing": 0.02 },
+        { "product": "Ajo", "qtyPerServing": 0.003 },
+        { "product": "Harina de trigo", "qtyPerServing": 0.02 },
+        { "product": "Arroz blanco", "qtyPerServing": 0.12 },
+        { "product": "Plátano verde", "qtyPerServing": 0.1 },
+        { "product": "Aceite vegetal", "qtyPerServing": 0.05 }
+      ],
+      "recipe": [
+        "Limpiar y hacer cortes diagonales al pescado. Marinar con limón, ajo, sal y pimienta 30 minutos.",
+        "Secar bien el pescado. Enharinar ligeramente.",
+        "Calentar aceite abundante en sartén hondo. Freír cada pescado 5-7 minutos por lado.",
+        "El aceite debe estar muy caliente para lograr exterior crujiente.",
+        "Preparar patacones: cortar plátano verde, freír, aplastar y freír de nuevo.",
+        "Servir mojarra con arroz de coco, patacones y ensalada."
+      ]
+    },
+    {
+      "name": "Trucha a la Plancha",
+      "servings": 30,
+      "ingredients": [
+        { "product": "Trucha arcoíris", "qtyPerServing": 0.2 },
+        { "product": "Limón", "qtyPerServing": 0.02 },
+        { "product": "Mantequilla", "qtyPerServing": 0.015 },
+        { "product": "Ajo", "qtyPerServing": 0.003 },
+        { "product": "Papa pastusa", "qtyPerServing": 0.12 },
+        { "product": "Arroz blanco", "qtyPerServing": 0.12 },
+        { "product": "Habichuela", "qtyPerServing": 0.04 }
+      ],
+      "recipe": [
+        "Abrir las truchas en mariposa. Sazonar con sal, pimienta, limón y ajo.",
+        "Calentar plancha a fuego alto. Untar con mantequilla.",
+        "Cocinar la trucha 4 minutos por lado. No mover hasta que suelte sola.",
+        "Cocinar las papas peladas en agua con sal hasta que estén tiernas.",
+        "Saltear habichuelas en mantequilla con ajo.",
+        "Servir la trucha con papas al vapor, habichuelas salteadas y arroz."
+      ]
+    },
+    {
+      "name": "Arroz Atollado Valluno",
+      "servings": 30,
+      "ingredients": [
+        { "product": "Costilla de cerdo", "qtyPerServing": 0.12 },
+        { "product": "Chorizo antioqueño", "qtyPerServing": 0.06 },
+        { "product": "Arroz blanco", "qtyPerServing": 0.15 },
+        { "product": "Papa criolla", "qtyPerServing": 0.06 },
+        { "product": "Hogao (refrito base)", "qtyPerServing": 0.04 },
+        { "product": "Comino", "qtyPerServing": 0.001 },
+        { "product": "Color (achiote)", "qtyPerServing": 0.002 },
+        { "product": "Cilantro", "qtyPerServing": 0.1 }
+      ],
+      "recipe": [
+        "Cocinar las costillas en agua con sal, cebolla y ajo. Reservar el caldo. Desmechar la carne.",
+        "Cortar los chorizos en rodajas y dorar en sartén.",
+        "Preparar hogao con tomate, cebolla, ajo y color.",
+        "En olla grande, sofreír el arroz con el hogao 3 minutos.",
+        "Agregar caldo caliente (proporción 1:2.5), papas criollas enteras, costilla y chorizo.",
+        "Cocinar revolviendo ocasionalmente hasta que quede cremoso (atollado). Servir con cilantro."
+      ]
+    },
+    {
+      "name": "Sobrebarriga en Salsa Criolla",
+      "servings": 30,
+      "ingredients": [
+        { "product": "Carne de res (lomo)", "qtyPerServing": 0.18 },
+        { "product": "Tomate", "qtyPerServing": 0.05 },
+        { "product": "Cebolla cabezona", "qtyPerServing": 0.04 },
+        { "product": "Papa pastusa", "qtyPerServing": 0.12 },
+        { "product": "Arroz blanco", "qtyPerServing": 0.12 },
+        { "product": "Comino", "qtyPerServing": 0.001 },
+        { "product": "Ajo", "qtyPerServing": 0.003 }
+      ],
+      "recipe": [
+        "Cocinar la sobrebarriga en olla a presión con agua, cebolla larga, ajo, comino y sal por 45 minutos.",
+        "Retirar y cortar en porciones. Reservar el caldo.",
+        "Preparar salsa criolla: sofreír cebolla en juliana, tomate concassé y ajo. Agregar un poco de caldo.",
+        "Colocar las porciones de carne en la salsa y cocinar 15 minutos.",
+        "Cocinar las papas peladas en el caldo restante.",
+        "Servir la sobrebarriga bañada en salsa con papas y arroz."
+      ]
+    },
+    {
+      "name": "Carne Asada con Chimichurri",
+      "servings": 30,
+      "ingredients": [
+        { "product": "Carne de res (lomo)", "qtyPerServing": 0.2 },
+        { "product": "Cilantro", "qtyPerServing": 0.15 },
+        { "product": "Ajo", "qtyPerServing": 0.005 },
+        { "product": "Aceite de oliva", "qtyPerServing": 0.01 },
+        { "product": "Vinagre", "qtyPerServing": 0.005 },
+        { "product": "Papa criolla", "qtyPerServing": 0.1 },
+        { "product": "Arroz blanco", "qtyPerServing": 0.12 }
+      ],
+      "recipe": [
+        "Sazonar la carne con sal gruesa y pimienta. Dejar a temperatura ambiente 30 minutos.",
+        "Preparar chimichurri: picar finamente cilantro, ajo, mezclar con aceite de oliva, vinagre, sal y pimienta.",
+        "Calentar parrilla a fuego alto. Asar la carne 5-6 minutos por lado para término medio.",
+        "Dejar reposar la carne 5 minutos antes de cortar.",
+        "Cocinar papas criollas enteras en agua con sal.",
+        "Servir la carne en rodajas con chimichurri, papas criollas y arroz."
+      ]
+    },
+    {
+      "name": "Pollo a la Broaster",
+      "servings": 30,
+      "ingredients": [
+        { "product": "Pechuga de pollo", "qtyPerServing": 0.2 },
+        { "product": "Harina de trigo", "qtyPerServing": 0.04 },
+        { "product": "Huevos", "qtyPerServing": 0.5 },
+        { "product": "Aceite vegetal", "qtyPerServing": 0.06 },
+        { "product": "Papa pastusa", "qtyPerServing": 0.15 },
+        { "product": "Sal", "qtyPerServing": 0.003 }
+      ],
+      "recipe": [
+        "Cortar el pollo en presas. Marinar con sal, pimienta, ajo en polvo y comino por 1 hora.",
+        "Preparar empanizado: harina sazonada con sal, pimienta y pimentón en polvo.",
+        "Pasar el pollo por huevo batido, luego por la harina sazonada. Repetir para doble capa.",
+        "Freír en aceite abundante a 170°C por 12-15 minutos hasta dorar y cocinar completamente.",
+        "Cortar papas en bastones, freír a 150°C y luego a 180°C para papas crujientes.",
+        "Servir con ensalada de lechuga y tomate."
+      ]
+    },
+    {
+      "name": "Tamal Tolimense",
+      "servings": 30,
+      "ingredients": [
+        { "product": "Harina de maíz", "qtyPerServing": 0.08 },
+        { "product": "Pechuga de pollo", "qtyPerServing": 0.08 },
+        { "product": "Costilla de cerdo", "qtyPerServing": 0.06 },
+        { "product": "Zanahoria", "qtyPerServing": 0.02 },
+        { "product": "Arveja verde", "qtyPerServing": 0.02 },
+        { "product": "Huevos", "qtyPerServing": 0.5 },
+        { "product": "Hogao (refrito base)", "qtyPerServing": 0.03 },
+        { "product": "Comino", "qtyPerServing": 0.001 }
+      ],
+      "recipe": [
+        "Preparar masa: mezclar harina de maíz con caldo de cerdo, hogao y color hasta obtener consistencia suave.",
+        "Cocinar y desmechar el pollo. Cocinar las costillas en trozos pequeños.",
+        "Cocinar huevos duros, pelar y cortar en rodajas.",
+        "Extender hojas de plátano, colocar porción de masa, agregar pollo, cerdo, huevo, zanahoria y arvejas.",
+        "Envolver bien y amarrar con cabuya.",
+        "Cocinar los tamales en olla con agua a fuego medio por 2.5 horas."
+      ]
+    },
+    {
+      "name": "Empanadas Colombianas",
+      "servings": 30,
+      "ingredients": [
+        { "product": "Harina de maíz", "qtyPerServing": 0.06 },
+        { "product": "Carne molida", "qtyPerServing": 0.06 },
+        { "product": "Papa pastusa", "qtyPerServing": 0.06 },
+        { "product": "Hogao (refrito base)", "qtyPerServing": 0.02 },
+        { "product": "Comino", "qtyPerServing": 0.001 },
+        { "product": "Aceite vegetal", "qtyPerServing": 0.05 },
+        { "product": "Limón", "qtyPerServing": 0.01 }
+      ],
+      "recipe": [
+        "Preparar el guiso: sofreír carne molida con hogao, comino, sal y pimienta.",
+        "Cocinar las papas, machacar e incorporar al guiso. Mezclar bien y dejar enfriar.",
+        "Preparar masa con harina de maíz, agua y sal. Debe quedar manejable sin agrietarse.",
+        "Extender porciones de masa en plástico, colocar relleno y cerrar en media luna.",
+        "Freír en aceite abundante a 180°C hasta que estén doradas y crujientes.",
+        "Servir con ají de cilantro y limón."
+      ]
+    },
+    {
+      "name": "Arepas Rellenas de Queso",
+      "servings": 30,
+      "ingredients": [
+        { "product": "Harina de maíz", "qtyPerServing": 0.08 },
+        { "product": "Queso doble crema", "qtyPerServing": 0.05 },
+        { "product": "Mantequilla", "qtyPerServing": 0.01 },
+        { "product": "Sal", "qtyPerServing": 0.002 },
+        { "product": "Leche entera", "qtyPerServing": 0.03 }
+      ],
+      "recipe": [
+        "Mezclar harina de maíz con agua tibia, leche, sal y una cucharada de mantequilla.",
+        "Amasar hasta obtener masa suave y homogénea sin grietas.",
+        "Dividir en porciones. Aplanar, colocar queso doble crema rallado en el centro.",
+        "Cerrar la arepa envolviendo el queso. Sellar bien los bordes.",
+        "Asar en plancha caliente con un poco de mantequilla, 4-5 minutos por lado.",
+        "El queso debe estar derretido por dentro al servir."
+      ]
+    },
+    {
+      "name": "Changua (Caldo de Huevo)",
+      "servings": 30,
+      "ingredients": [
+        { "product": "Leche entera", "qtyPerServing": 0.2 },
+        { "product": "Huevos", "qtyPerServing": 1 },
+        { "product": "Cebolla larga", "qtyPerServing": 0.02 },
+        { "product": "Cilantro", "qtyPerServing": 0.1 },
+        { "product": "Sal", "qtyPerServing": 0.003 }
+      ],
+      "recipe": [
+        "Hervir agua con sal y cebolla larga picada finamente.",
+        "Agregar la leche. Llevar a hervor suave, no dejar que hierva fuerte.",
+        "Romper los huevos uno a uno directamente en el caldo. No revolver para que queden enteros.",
+        "Cocinar 3-4 minutos hasta que la clara esté cocida pero la yema líquida.",
+        "Agregar cilantro fresco picado.",
+        "Servir caliente con pan o calado."
+      ]
+    },
+    {
+      "name": "Caldo de Costilla",
+      "servings": 30,
+      "ingredients": [
+        { "product": "Costilla de cerdo", "qtyPerServing": 0.12 },
+        { "product": "Papa criolla", "qtyPerServing": 0.08 },
+        { "product": "Cebolla larga", "qtyPerServing": 0.02 },
+        { "product": "Cilantro", "qtyPerServing": 0.1 },
+        { "product": "Ajo", "qtyPerServing": 0.003 },
+        { "product": "Comino", "qtyPerServing": 0.001 }
+      ],
+      "recipe": [
+        "Poner las costillas en agua fría con cebolla larga, ajo machacado y comino.",
+        "Llevar a ebullición. Bajar el fuego y cocinar 40 minutos espumando ocasionalmente.",
+        "Agregar las papas criollas peladas. Cocinar 15 minutos más hasta que se deshagan parcialmente.",
+        "El caldo debe quedar ligeramente espeso por la papa.",
+        "Rectificar sal. Servir caliente con abundante cilantro fresco.",
+        "Acompañar con arepa o pan."
+      ]
+    },
+    {
+      "name": "Sopa de Lentejas",
+      "servings": 30,
+      "ingredients": [
+        { "product": "Lentejas", "qtyPerServing": 0.08 },
+        { "product": "Papa pastusa", "qtyPerServing": 0.06 },
+        { "product": "Zanahoria", "qtyPerServing": 0.03 },
+        { "product": "Plátano verde", "qtyPerServing": 0.05 },
+        { "product": "Hogao (refrito base)", "qtyPerServing": 0.03 },
+        { "product": "Comino", "qtyPerServing": 0.001 },
+        { "product": "Cilantro", "qtyPerServing": 0.1 }
+      ],
+      "recipe": [
+        "Lavar las lentejas y cocinar en agua con una rama de cebolla larga.",
+        "Cuando las lentejas estén a mitad de cocción (20 min), agregar papa en cubos, zanahoria en rodajas y plátano verde en trozos.",
+        "Preparar hogao y agregarlo a la sopa.",
+        "Cocinar hasta que todo esté tierno (20 minutos más).",
+        "Agregar comino y rectificar sal.",
+        "Servir con cilantro picado y arroz blanco como acompañante."
+      ]
+    },
+    {
+      "name": "Crema de Ahuyama",
+      "servings": 30,
+      "ingredients": [
+        { "product": "Ahuyama", "qtyPerServing": 0.15 },
+        { "product": "Crema de leche", "qtyPerServing": 0.03 },
+        { "product": "Cebolla cabezona", "qtyPerServing": 0.02 },
+        { "product": "Ajo", "qtyPerServing": 0.002 },
+        { "product": "Mantequilla", "qtyPerServing": 0.01 },
+        { "product": "Sal", "qtyPerServing": 0.003 }
+      ],
+      "recipe": [
+        "Pelar la ahuyama y cortar en trozos. Cocinar en agua con sal hasta que esté muy blanda.",
+        "En otra olla, sofreír cebolla y ajo en mantequilla hasta transparentar.",
+        "Licuar la ahuyama cocida con su agua y el sofrito.",
+        "Regresar a la olla. Agregar crema de leche. Calentar sin hervir.",
+        "Ajustar consistencia con más caldo si es necesario. Sazonar con sal y pimienta.",
+        "Servir caliente con crutones o queso rallado encima."
+      ]
+    },
+    {
+      "name": "Cazuela de Mariscos",
+      "servings": 30,
+      "ingredients": [
+        { "product": "Camarones", "qtyPerServing": 0.1 },
+        { "product": "Pescado tilapia", "qtyPerServing": 0.1 },
+        { "product": "Leche de coco", "qtyPerServing": 0.06 },
+        { "product": "Tomate", "qtyPerServing": 0.04 },
+        { "product": "Cebolla cabezona", "qtyPerServing": 0.03 },
+        { "product": "Pimentón rojo", "qtyPerServing": 0.02 },
+        { "product": "Arroz blanco", "qtyPerServing": 0.12 },
+        { "product": "Plátano verde", "qtyPerServing": 0.08 }
+      ],
+      "recipe": [
+        "Preparar sofrito con cebolla, tomate, pimentón y ajo.",
+        "Agregar leche de coco y llevar a hervor suave.",
+        "Agregar el pescado cortado en cubos. Cocinar 5 minutos.",
+        "Incorporar los camarones limpios. Cocinar 3-4 minutos más (no sobrecocinar).",
+        "Sazonar con sal, pimienta y un toque de cilantro.",
+        "Servir la cazuela con arroz de coco y patacones."
+      ]
+    },
+    {
+      "name": "Pasta en Salsa Boloñesa",
+      "servings": 30,
+      "ingredients": [
+        { "product": "Pasta espagueti", "qtyPerServing": 0.12 },
+        { "product": "Carne molida", "qtyPerServing": 0.12 },
+        { "product": "Tomate", "qtyPerServing": 0.08 },
+        { "product": "Cebolla cabezona", "qtyPerServing": 0.03 },
+        { "product": "Zanahoria", "qtyPerServing": 0.02 },
+        { "product": "Ajo", "qtyPerServing": 0.003 },
+        { "product": "Queso parmesano", "qtyPerServing": 0.01 },
+        { "product": "Aceite de oliva", "qtyPerServing": 0.01 }
+      ],
+      "recipe": [
+        "Picar finamente cebolla, zanahoria y ajo. Sofreír en aceite de oliva.",
+        "Agregar la carne molida. Cocinar desmenuzando hasta que dore completamente.",
+        "Añadir tomates picados (o salsa de tomate). Sazonar con sal, pimienta y orégano.",
+        "Cocinar a fuego bajo 30 minutos hasta que la salsa espese.",
+        "Cocinar la pasta al dente en agua abundante con sal. Escurrir.",
+        "Servir la pasta con salsa boloñesa encima y queso parmesano rallado."
+      ]
+    },
+    {
+      "name": "Pasta Fusilli en Salsa Blanca con Pollo",
+      "servings": 30,
+      "ingredients": [
+        { "product": "Pasta fusilli", "qtyPerServing": 0.12 },
+        { "product": "Pechuga de pollo", "qtyPerServing": 0.12 },
+        { "product": "Crema de leche", "qtyPerServing": 0.05 },
+        { "product": "Mantequilla", "qtyPerServing": 0.01 },
+        { "product": "Harina de trigo", "qtyPerServing": 0.01 },
+        { "product": "Queso parmesano", "qtyPerServing": 0.01 },
+        { "product": "Ajo", "qtyPerServing": 0.003 }
+      ],
+      "recipe": [
+        "Cocinar y desmechar el pollo sazonado con sal y pimienta.",
+        "Preparar salsa bechamel: derretir mantequilla, agregar harina y cocinar 2 minutos. Incorporar leche y crema poco a poco sin dejar de batir.",
+        "Agregar ajo finamente picado y queso parmesano a la salsa. Sazonar.",
+        "Cocinar los fusilli al dente. Escurrir.",
+        "Mezclar pasta con salsa y pollo desmechado.",
+        "Servir caliente con un toque extra de parmesano."
+      ]
+    },
+    {
+      "name": "Sopa de Plátano Verde",
+      "servings": 30,
+      "ingredients": [
+        { "product": "Plátano verde", "qtyPerServing": 0.12 },
+        { "product": "Pechuga de pollo", "qtyPerServing": 0.08 },
+        { "product": "Cebolla larga", "qtyPerServing": 0.02 },
+        { "product": "Ajo", "qtyPerServing": 0.002 },
+        { "product": "Comino", "qtyPerServing": 0.001 },
+        { "product": "Cilantro", "qtyPerServing": 0.1 }
+      ],
+      "recipe": [
+        "Cocinar el pollo en agua con cebolla larga y ajo para hacer caldo.",
+        "Pelar los plátanos verdes y rallar grueso directamente en el caldo hirviendo.",
+        "El plátano rallado espesará la sopa naturalmente.",
+        "Agregar comino y sal al gusto.",
+        "Desmechar el pollo y reincorporar al caldo.",
+        "Servir con cilantro fresco y arepa."
+      ]
+    },
+    {
+      "name": "Arroz de Coco con Pescado",
+      "servings": 30,
+      "ingredients": [
+        { "product": "Arroz blanco", "qtyPerServing": 0.15 },
+        { "product": "Leche de coco", "qtyPerServing": 0.06 },
+        { "product": "Pescado tilapia", "qtyPerServing": 0.18 },
+        { "product": "Azúcar", "qtyPerServing": 0.005 },
+        { "product": "Plátano verde", "qtyPerServing": 0.08 },
+        { "product": "Limón", "qtyPerServing": 0.02 }
+      ],
+      "recipe": [
+        "Reducir leche de coco con azúcar y sal a fuego medio hasta que se separe la grasa (tití).",
+        "Agregar el arroz lavado. Sofreír en el tití 2 minutos.",
+        "Agregar agua caliente (proporción 1:1.5). Cocinar tapado a fuego bajo.",
+        "Sazonar el pescado con limón, ajo, sal y pimienta. Freír o asar.",
+        "Preparar patacones con plátano verde.",
+        "Servir el arroz de coco con el pescado encima y patacones."
+      ]
+    },
+    {
+      "name": "Ensalada César con Pollo",
+      "servings": 30,
+      "ingredients": [
+        { "product": "Pechuga de pollo", "qtyPerServing": 0.15 },
+        { "product": "Lechuga crespa", "qtyPerServing": 0.15 },
+        { "product": "Queso parmesano", "qtyPerServing": 0.015 },
+        { "product": "Huevos", "qtyPerServing": 0.3 },
+        { "product": "Aceite de oliva", "qtyPerServing": 0.01 },
+        { "product": "Limón", "qtyPerServing": 0.01 },
+        { "product": "Ajo", "qtyPerServing": 0.002 }
+      ],
+      "recipe": [
+        "Sazonar las pechugas. Asar a la plancha hasta cocción completa. Cortar en tiras.",
+        "Lavar y secar la lechuga. Trocear con las manos (nunca cortar con cuchillo).",
+        "Preparar aderezo: licuar huevo, ajo, limón, aceite de oliva y parmesano rallado.",
+        "Tostar cubos de pan en horno con aceite de oliva para crutones.",
+        "Mezclar lechuga con aderezo. Agregar pollo, crutones y parmesano en láminas.",
+        "Servir inmediatamente para mantener la frescura."
+      ]
+    },
+    {
+      "name": "Mazamorra Chiquita",
+      "servings": 30,
+      "ingredients": [
+        { "product": "Papa pastusa", "qtyPerServing": 0.06 },
+        { "product": "Papa criolla", "qtyPerServing": 0.04 },
+        { "product": "Habichuela", "qtyPerServing": 0.03 },
+        { "product": "Arveja verde", "qtyPerServing": 0.03 },
+        { "product": "Mazorca", "qtyPerServing": 0.3 },
+        { "product": "Carne de res (lomo)", "qtyPerServing": 0.1 },
+        { "product": "Cilantro", "qtyPerServing": 0.1 }
+      ],
+      "recipe": [
+        "Cocinar la carne en trozos en agua abundante con cebolla y ajo hasta que esté tierna.",
+        "Agregar las papas en cubos, mazorca en rodajas, arvejas y habichuelas en trozos.",
+        "La papa criolla se deshará y espesará la sopa naturalmente.",
+        "Cocinar 25-30 minutos hasta que todos los vegetales estén tiernos.",
+        "Rectificar sal y comino.",
+        "Servir bien caliente con cilantro fresco."
+      ]
+    },
+    {
+      "name": "Pollo en Salsa de Champiñones",
+      "servings": 30,
+      "ingredients": [
+        { "product": "Pechuga de pollo", "qtyPerServing": 0.18 },
+        { "product": "Crema de leche", "qtyPerServing": 0.04 },
+        { "product": "Cebolla cabezona", "qtyPerServing": 0.03 },
+        { "product": "Ajo", "qtyPerServing": 0.003 },
+        { "product": "Mantequilla", "qtyPerServing": 0.01 },
+        { "product": "Arroz blanco", "qtyPerServing": 0.12 },
+        { "product": "Sal", "qtyPerServing": 0.003 }
+      ],
+      "recipe": [
+        "Filetear las pechugas. Sazonar con sal, pimienta y ajo.",
+        "Sellar el pollo en mantequilla a fuego alto. Retirar y reservar.",
+        "En la misma sartén, sofreír cebolla picada y champiñones en láminas.",
+        "Agregar crema de leche, sal y pimienta. Reducir 5 minutos.",
+        "Regresar el pollo a la salsa. Cocinar 5 minutos más.",
+        "Servir con arroz blanco y vegetales al vapor."
+      ]
+    },
+    {
+      "name": "Carne Desmechada",
+      "servings": 30,
+      "ingredients": [
+        { "product": "Carne de res (lomo)", "qtyPerServing": 0.18 },
+        { "product": "Tomate", "qtyPerServing": 0.05 },
+        { "product": "Cebolla cabezona", "qtyPerServing": 0.04 },
+        { "product": "Pimentón rojo", "qtyPerServing": 0.02 },
+        { "product": "Comino", "qtyPerServing": 0.001 },
+        { "product": "Arroz blanco", "qtyPerServing": 0.12 },
+        { "product": "Plátano maduro", "qtyPerServing": 0.08 }
+      ],
+      "recipe": [
+        "Cocinar la carne en olla a presión con cebolla, ajo y sal por 40 minutos.",
+        "Retirar y desmechar en hebras. Reservar caldo.",
+        "Preparar hogao: sofreír cebolla, tomate y pimentón. Agregar comino.",
+        "Incorporar la carne desmechada al hogao. Agregar un poco de caldo.",
+        "Cocinar a fuego bajo 15 minutos hasta que absorba la salsa.",
+        "Servir con arroz, plátano maduro frito y aguacate."
+      ]
+    },
+    {
+      "name": "Sopa de Tortilla",
+      "servings": 30,
+      "ingredients": [
+        { "product": "Harina de maíz", "qtyPerServing": 0.04 },
+        { "product": "Pechuga de pollo", "qtyPerServing": 0.08 },
+        { "product": "Papa pastusa", "qtyPerServing": 0.06 },
+        { "product": "Huevos", "qtyPerServing": 0.5 },
+        { "product": "Leche entera", "qtyPerServing": 0.03 },
+        { "product": "Cilantro", "qtyPerServing": 0.1 }
+      ],
+      "recipe": [
+        "Preparar tortillas: mezclar huevos con harina de maíz y leche. Cocinar como crepes delgadas en sartén.",
+        "Enrollar las tortillas y cortar en espirales.",
+        "Preparar caldo con pollo, cebolla y ajo. Desmechar el pollo.",
+        "Agregar papas en cubos al caldo y cocinar hasta que estén tiernas.",
+        "Incorporar las espirales de tortilla y el pollo desmechado.",
+        "Servir caliente con cilantro."
+      ]
+    },
+    {
+      "name": "Arroz con Camarones",
+      "servings": 30,
+      "ingredients": [
+        { "product": "Camarones", "qtyPerServing": 0.12 },
+        { "product": "Arroz blanco", "qtyPerServing": 0.15 },
+        { "product": "Leche de coco", "qtyPerServing": 0.04 },
+        { "product": "Pimentón rojo", "qtyPerServing": 0.02 },
+        { "product": "Cebolla cabezona", "qtyPerServing": 0.03 },
+        { "product": "Ajo", "qtyPerServing": 0.003 },
+        { "product": "Cilantro", "qtyPerServing": 0.1 }
+      ],
+      "recipe": [
+        "Limpiar y desvenar los camarones. Reservar las cáscaras.",
+        "Hacer fumé: hervir las cáscaras en agua 15 minutos. Colar.",
+        "Sofreír cebolla, ajo y pimentón en aceite. Agregar arroz y sofreír 2 minutos.",
+        "Agregar fumé caliente y leche de coco. Cocinar tapado a fuego bajo.",
+        "Cuando el arroz esté casi listo, agregar los camarones encima. Tapar 5 minutos.",
+        "Servir con cilantro fresco y limón."
+      ]
+    },
+    {
+      "name": "Seco de Pollo",
+      "servings": 30,
+      "ingredients": [
+        { "product": "Pechuga de pollo", "qtyPerServing": 0.18 },
+        { "product": "Tomate", "qtyPerServing": 0.05 },
+        { "product": "Cebolla cabezona", "qtyPerServing": 0.03 },
+        { "product": "Pimentón verde", "qtyPerServing": 0.02 },
+        { "product": "Cilantro", "qtyPerServing": 0.15 },
+        { "product": "Comino", "qtyPerServing": 0.001 },
+        { "product": "Arroz blanco", "qtyPerServing": 0.12 },
+        { "product": "Plátano maduro", "qtyPerServing": 0.08 }
+      ],
+      "recipe": [
+        "Licuar tomate, cebolla, pimentón y cilantro crudo para hacer la salsa base.",
+        "Sazonar el pollo con sal, comino y pimienta.",
+        "Sellar el pollo en aceite caliente hasta dorar.",
+        "Agregar la salsa licuada. Cocinar tapado a fuego bajo 25-30 minutos.",
+        "La salsa debe reducir y espesar naturalmente.",
+        "Servir con arroz blanco y tajadas de plátano maduro."
+      ]
+    },
+    {
+      "name": "Mute Santandereano",
+      "servings": 30,
+      "ingredients": [
+        { "product": "Harina de maíz", "qtyPerServing": 0.05 },
+        { "product": "Fríjoles blancos", "qtyPerServing": 0.05 },
+        { "product": "Costilla de cerdo", "qtyPerServing": 0.08 },
+        { "product": "Papa pastusa", "qtyPerServing": 0.06 },
+        { "product": "Yuca", "qtyPerServing": 0.05 },
+        { "product": "Zanahoria", "qtyPerServing": 0.03 },
+        { "product": "Cilantro", "qtyPerServing": 0.1 }
+      ],
+      "recipe": [
+        "Remojar maíz pelado y fríjoles desde la noche anterior.",
+        "Cocinar el maíz y fríjoles con las costillas en olla grande hasta que estén tiernos.",
+        "Agregar papa, yuca y zanahoria en trozos.",
+        "Cocinar 25 minutos más. La papa espesará el caldo.",
+        "Sazonar con comino, ajo y cilantro.",
+        "Servir caliente como plato único."
+      ]
+    },
+    {
+      "name": "Garbanzo Guisado con Cerdo",
+      "servings": 30,
+      "ingredients": [
+        { "product": "Garbanzos", "qtyPerServing": 0.1 },
+        { "product": "Costilla de cerdo", "qtyPerServing": 0.1 },
+        { "product": "Tomate", "qtyPerServing": 0.04 },
+        { "product": "Cebolla cabezona", "qtyPerServing": 0.03 },
+        { "product": "Comino", "qtyPerServing": 0.001 },
+        { "product": "Arroz blanco", "qtyPerServing": 0.12 },
+        { "product": "Cilantro", "qtyPerServing": 0.1 }
+      ],
+      "recipe": [
+        "Remojar los garbanzos 12 horas. Cocinar en olla a presión 30 minutos.",
+        "En sartén aparte, dorar las costillas cortadas en trozos.",
+        "Preparar guiso con tomate, cebolla, ajo y comino.",
+        "Mezclar garbanzos, cerdo y guiso en la olla.",
+        "Cocinar a fuego bajo 20 minutos hasta que los sabores se integren.",
+        "Servir con arroz blanco y cilantro."
+      ]
+    },
+    {
+      "name": "Huevos Pericos con Arepa",
+      "servings": 30,
+      "ingredients": [
+        { "product": "Huevos", "qtyPerServing": 2 },
+        { "product": "Tomate", "qtyPerServing": 0.03 },
+        { "product": "Cebolla larga", "qtyPerServing": 0.02 },
+        { "product": "Harina de maíz", "qtyPerServing": 0.05 },
+        { "product": "Mantequilla", "qtyPerServing": 0.01 },
+        { "product": "Sal", "qtyPerServing": 0.002 }
+      ],
+      "recipe": [
+        "Picar tomate en cubos pequeños y cebolla larga finamente.",
+        "Sofreír el tomate y cebolla en mantequilla a fuego medio.",
+        "Batir los huevos con sal. Verter sobre el sofrito.",
+        "Revolver suavemente hasta obtener huevos cremosos (no secos).",
+        "Preparar arepas: harina de maíz con sal y agua. Asar en plancha.",
+        "Servir los huevos pericos con arepa y chocolate caliente."
+      ]
+    },
+    {
+      "name": "Calentado (Recalentado Antioqueño)",
+      "servings": 30,
+      "ingredients": [
+        { "product": "Fríjoles rojos", "qtyPerServing": 0.08 },
+        { "product": "Arroz blanco", "qtyPerServing": 0.12 },
+        { "product": "Huevos", "qtyPerServing": 1 },
+        { "product": "Chorizo antioqueño", "qtyPerServing": 0.06 },
+        { "product": "Hogao (refrito base)", "qtyPerServing": 0.03 },
+        { "product": "Harina de maíz", "qtyPerServing": 0.05 }
+      ],
+      "recipe": [
+        "Calentar los fríjoles del día anterior en sartén con un poco de hogao.",
+        "Agregar el arroz del día anterior. Mezclar con los fríjoles y sofreír.",
+        "Cocinar hasta que la mezcla esté caliente y ligeramente dorada.",
+        "En sartén aparte, freír los huevos y dorar los chorizos.",
+        "Preparar arepas en plancha.",
+        "Servir el calentado con huevo frito, chorizo y arepa."
+      ]
+    },
+    {
+      "name": "Pollo Guisado",
+      "servings": 30,
+      "ingredients": [
+        { "product": "Pechuga de pollo", "qtyPerServing": 0.18 },
+        { "product": "Tomate", "qtyPerServing": 0.05 },
+        { "product": "Cebolla cabezona", "qtyPerServing": 0.03 },
+        { "product": "Pimentón rojo", "qtyPerServing": 0.02 },
+        { "product": "Ajo", "qtyPerServing": 0.003 },
+        { "product": "Comino", "qtyPerServing": 0.001 },
+        { "product": "Arroz blanco", "qtyPerServing": 0.12 },
+        { "product": "Papa criolla", "qtyPerServing": 0.08 }
+      ],
+      "recipe": [
+        "Cortar el pollo en presas. Sazonar con sal, comino, ajo y pimienta.",
+        "Dorar el pollo en aceite caliente por ambos lados.",
+        "Agregar hogao (tomate, cebolla, pimentón sofritos). Cubrir con un poco de agua.",
+        "Tapar y cocinar a fuego bajo 25 minutos.",
+        "Agregar papas criollas 10 minutos antes de terminar.",
+        "Servir con arroz blanco."
+      ]
+    },
+    {
+      "name": "Chuleta de Cerdo Apanada",
+      "servings": 30,
+      "ingredients": [
+        { "product": "Costilla de cerdo", "qtyPerServing": 0.18 },
+        { "product": "Huevos", "qtyPerServing": 0.5 },
+        { "product": "Harina de trigo", "qtyPerServing": 0.03 },
+        { "product": "Aceite vegetal", "qtyPerServing": 0.05 },
+        { "product": "Arroz blanco", "qtyPerServing": 0.12 },
+        { "product": "Papa pastusa", "qtyPerServing": 0.12 },
+        { "product": "Limón", "qtyPerServing": 0.01 }
+      ],
+      "recipe": [
+        "Aplanar las chuletas con mazo. Sazonar con sal, pimienta, ajo y limón.",
+        "Preparar estación de empanizado: harina, huevo batido, pan rallado.",
+        "Pasar cada chuleta por harina, huevo y pan rallado en ese orden.",
+        "Freír en aceite caliente a 170°C hasta dorar (4-5 minutos por lado).",
+        "Preparar papas a la francesa.",
+        "Servir con arroz, papas fritas y ensalada."
+      ]
+    },
+    {
+      "name": "Lengua en Salsa",
+      "servings": 30,
+      "ingredients": [
+        { "product": "Carne de res (lomo)", "qtyPerServing": 0.18 },
+        { "product": "Tomate", "qtyPerServing": 0.06 },
+        { "product": "Cebolla cabezona", "qtyPerServing": 0.04 },
+        { "product": "Zanahoria", "qtyPerServing": 0.03 },
+        { "product": "Arveja verde", "qtyPerServing": 0.02 },
+        { "product": "Arroz blanco", "qtyPerServing": 0.12 },
+        { "product": "Papa pastusa", "qtyPerServing": 0.1 }
+      ],
+      "recipe": [
+        "Cocinar la lengua en olla a presión con cebolla, ajo y laurel por 1 hora.",
+        "Retirar, pelar la membrana y cortar en rodajas.",
+        "Preparar salsa: sofreír cebolla, tomate licuado, zanahoria en cubos y arvejas.",
+        "Agregar caldo de la cocción. Cocinar 15 minutos.",
+        "Incorporar las rodajas de lengua a la salsa. Calentar 10 minutos.",
+        "Servir con arroz blanco y papas al vapor."
+      ]
+    },
+    {
+      "name": "Arroz con Verduras",
+      "servings": 30,
+      "ingredients": [
+        { "product": "Arroz blanco", "qtyPerServing": 0.15 },
+        { "product": "Zanahoria", "qtyPerServing": 0.04 },
+        { "product": "Habichuela", "qtyPerServing": 0.03 },
+        { "product": "Arveja verde", "qtyPerServing": 0.03 },
+        { "product": "Pimentón rojo", "qtyPerServing": 0.02 },
+        { "product": "Mazorca", "qtyPerServing": 0.3 },
+        { "product": "Cebolla cabezona", "qtyPerServing": 0.02 }
+      ],
+      "recipe": [
+        "Picar todas las verduras en cubos pequeños uniformes.",
+        "Sofreír cebolla en aceite. Agregar zanahoria y habichuela (las más duras primero).",
+        "Agregar arroz lavado y sofreír 2 minutos con las verduras.",
+        "Incorporar agua caliente, arvejas y granos de mazorca. Sazonar.",
+        "Cocinar tapado a fuego bajo 20 minutos.",
+        "Agregar pimentón picado 5 minutos antes de terminar. Servir como acompañante."
+      ]
+    },
+    {
+      "name": "Sopa de Garbanzos",
+      "servings": 30,
+      "ingredients": [
+        { "product": "Garbanzos", "qtyPerServing": 0.08 },
+        { "product": "Papa pastusa", "qtyPerServing": 0.06 },
+        { "product": "Zanahoria", "qtyPerServing": 0.03 },
+        { "product": "Cebolla cabezona", "qtyPerServing": 0.02 },
+        { "product": "Ajo", "qtyPerServing": 0.002 },
+        { "product": "Comino", "qtyPerServing": 0.001 },
+        { "product": "Cilantro", "qtyPerServing": 0.1 }
+      ],
+      "recipe": [
+        "Remojar garbanzos 12 horas. Cocinar hasta que estén tiernos.",
+        "Agregar papa en cubos, zanahoria en rodajas.",
+        "Preparar sofrito con cebolla, ajo y comino. Incorporar a la sopa.",
+        "Cocinar 20 minutos hasta que los vegetales estén tiernos.",
+        "Licuar una parte de la sopa para espesar (opcional).",
+        "Servir con cilantro fresco."
+      ]
+    },
+    {
+      "name": "Patacón con Hogao y Carne",
+      "servings": 30,
+      "ingredients": [
+        { "product": "Plátano verde", "qtyPerServing": 0.15 },
+        { "product": "Carne molida", "qtyPerServing": 0.12 },
+        { "product": "Hogao (refrito base)", "qtyPerServing": 0.05 },
+        { "product": "Queso doble crema", "qtyPerServing": 0.03 },
+        { "product": "Aceite vegetal", "qtyPerServing": 0.05 },
+        { "product": "Aguacate", "qtyPerServing": 0.3 }
+      ],
+      "recipe": [
+        "Pelar y cortar plátano verde en trozos gruesos.",
+        "Freír en aceite a temperatura media hasta dorar ligeramente. Retirar.",
+        "Aplastar cada trozo con el fondo de un plato. Freír de nuevo hasta crujientes.",
+        "Preparar carne molida con hogao, comino y sal.",
+        "Colocar el patacón como base, agregar carne, hogao, queso rallado.",
+        "Servir con rodajas de aguacate y ají."
+      ]
+    },
+    {
+      "name": "Mondongo",
+      "servings": 30,
+      "ingredients": [
+        { "product": "Carne de res (lomo)", "qtyPerServing": 0.15 },
+        { "product": "Papa pastusa", "qtyPerServing": 0.08 },
+        { "product": "Yuca", "qtyPerServing": 0.06 },
+        { "product": "Zanahoria", "qtyPerServing": 0.03 },
+        { "product": "Cebolla cabezona", "qtyPerServing": 0.03 },
+        { "product": "Comino", "qtyPerServing": 0.001 },
+        { "product": "Cilantro", "qtyPerServing": 0.1 },
+        { "product": "Arroz blanco", "qtyPerServing": 0.12 }
+      ],
+      "recipe": [
+        "Lavar muy bien la panza (mondongo). Cocinar en olla a presión por 1 hora con limón y sal.",
+        "Cortar en trozos pequeños.",
+        "En olla grande, cocinar con caldo, papa, yuca y zanahoria en trozos.",
+        "Agregar sofrito de cebolla, ajo y comino.",
+        "Cocinar 30 minutos más hasta que todo esté tierno.",
+        "Servir con arroz blanco, cilantro y limón."
+      ]
+    },
+    {
+      "name": "Chocolate Santafereño con Almojábana",
+      "servings": 30,
+      "ingredients": [
+        { "product": "Chocolate de mesa", "qtyPerServing": 0.5 },
+        { "product": "Leche entera", "qtyPerServing": 0.2 },
+        { "product": "Queso campesino", "qtyPerServing": 0.04 },
+        { "product": "Harina de maíz", "qtyPerServing": 0.05 },
+        { "product": "Huevos", "qtyPerServing": 0.3 },
+        { "product": "Azúcar", "qtyPerServing": 0.01 }
+      ],
+      "recipe": [
+        "Calentar leche con agua (mitad y mitad). Agregar pastilla de chocolate.",
+        "Batir con molinillo hasta obtener espuma. No dejar hervir.",
+        "Para almojábanas: mezclar harina de maíz, queso campesino rallado, huevo y sal.",
+        "Formar bolitas. Hornear a 200°C por 20 minutos hasta dorar.",
+        "Cortar queso campesino en tajadas para derretir en el chocolate.",
+        "Servir chocolate caliente con almojábanas y queso."
+      ]
+    },
+    {
+      "name": "Agua de Panela con Limón y Empanadas",
+      "servings": 30,
+      "ingredients": [
+        { "product": "Panela", "qtyPerServing": 0.3 },
+        { "product": "Limón", "qtyPerServing": 0.02 },
+        { "product": "Harina de maíz", "qtyPerServing": 0.06 },
+        { "product": "Papa pastusa", "qtyPerServing": 0.04 },
+        { "product": "Carne molida", "qtyPerServing": 0.04 },
+        { "product": "Aceite vegetal", "qtyPerServing": 0.04 }
+      ],
+      "recipe": [
+        "Disolver panela rallada en agua caliente. Dejar enfriar.",
+        "Agregar jugo de limón al gusto. Servir fría o caliente.",
+        "Para empanadas: preparar guiso de carne molida con papa machacada y hogao.",
+        "Hacer masa con harina de maíz y agua. Rellenar y cerrar en media luna.",
+        "Freír hasta dorar en aceite caliente.",
+        "Acompañar el agua de panela con empanadas y ají."
+      ]
+    },
+    {
+      "name": "Avena Colombiana con Pan de Bono",
+      "servings": 30,
+      "ingredients": [
+        { "product": "Avena en hojuelas", "qtyPerServing": 0.04 },
+        { "product": "Leche entera", "qtyPerServing": 0.15 },
+        { "product": "Azúcar", "qtyPerServing": 0.015 },
+        { "product": "Harina de maíz", "qtyPerServing": 0.04 },
+        { "product": "Queso doble crema", "qtyPerServing": 0.04 },
+        { "product": "Huevos", "qtyPerServing": 0.3 }
+      ],
+      "recipe": [
+        "Cocinar avena en agua 10 minutos. Agregar leche y azúcar. Licuar hasta cremosa.",
+        "Enfriar y servir fría con canela espolvoreada.",
+        "Para pan de bono: mezclar almidón de yuca, queso doble crema rallado, huevo y harina de maíz.",
+        "Amasar hasta obtener masa suave. Formar bolitas.",
+        "Hornear a 200°C por 15-20 minutos hasta dorar.",
+        "Servir la avena fría con pandebonos calientes."
+      ]
+    },
+    {
+      "name": "Viudo de Pescado",
+      "servings": 30,
+      "ingredients": [
+        { "product": "Pescado tilapia", "qtyPerServing": 0.2 },
+        { "product": "Yuca", "qtyPerServing": 0.1 },
+        { "product": "Plátano verde", "qtyPerServing": 0.1 },
+        { "product": "Papa pastusa", "qtyPerServing": 0.08 },
+        { "product": "Tomate", "qtyPerServing": 0.04 },
+        { "product": "Cebolla larga", "qtyPerServing": 0.02 },
+        { "product": "Cilantro", "qtyPerServing": 0.1 },
+        { "product": "Comino", "qtyPerServing": 0.001 }
+      ],
+      "recipe": [
+        "Cocinar yuca, plátano verde y papa en agua con sal hasta que estén tiernos.",
+        "Preparar hogao con tomate, cebolla larga, ajo y comino.",
+        "Colocar los trozos de pescado sobre las verduras cocidas.",
+        "Cubrir con el hogao. Tapar la olla y cocinar a fuego bajo 15 minutos.",
+        "El pescado se cocina al vapor sobre los tubérculos.",
+        "Servir cada porción con sus verduras, pescado y bastante hogao."
+      ]
+    },
+    {
+      "name": "Lechona Tolimense",
+      "servings": 30,
+      "ingredients": [
+        { "product": "Costilla de cerdo", "qtyPerServing": 0.2 },
+        { "product": "Arroz blanco", "qtyPerServing": 0.1 },
+        { "product": "Arveja verde", "qtyPerServing": 0.04 },
+        { "product": "Cebolla cabezona", "qtyPerServing": 0.03 },
+        { "product": "Comino", "qtyPerServing": 0.002 },
+        { "product": "Ajo", "qtyPerServing": 0.005 },
+        { "product": "Sal", "qtyPerServing": 0.004 },
+        { "product": "Harina de maíz", "qtyPerServing": 0.05 }
+      ],
+      "recipe": [
+        "Sazonar la carne de cerdo con ajo, comino, cebolla, sal y pimienta. Marinar toda la noche.",
+        "Cocinar el arroz con arvejas amarillas hasta que esté al dente.",
+        "Mezclar el arroz con parte de la sazón de la carne.",
+        "En bandeja de horno, colocar capas de carne y arroz.",
+        "Hornear cubierto a 160°C por 3 horas. Destapar última media hora para dorar.",
+        "Servir con arepa de maíz y limón."
+      ]
+    },
+    {
+      "name": "Ceviche de Camarón Colombiano",
+      "servings": 30,
+      "ingredients": [
+        { "product": "Camarones", "qtyPerServing": 0.12 },
+        { "product": "Limón", "qtyPerServing": 0.04 },
+        { "product": "Tomate", "qtyPerServing": 0.04 },
+        { "product": "Cebolla cabezona", "qtyPerServing": 0.03 },
+        { "product": "Cilantro", "qtyPerServing": 0.1 },
+        { "product": "Salsa de tomate", "qtyPerServing": 0.02 },
+        { "product": "Aguacate", "qtyPerServing": 0.3 }
+      ],
+      "recipe": [
+        "Cocinar los camarones en agua con sal por 3 minutos. Enfriar en agua con hielo.",
+        "Picar cebolla en pluma fina, tomate en cubos y cilantro.",
+        "Mezclar camarones con las verduras.",
+        "Preparar salsa: jugo de limón, salsa de tomate, sal y pimienta.",
+        "Marinar el ceviche en la salsa mínimo 30 minutos en refrigeración.",
+        "Servir frío en copa con galletas de soda y aguacate."
+      ]
+    },
+    {
+      "name": "Lomo de Res al Trapo",
+      "servings": 30,
+      "ingredients": [
+        { "product": "Carne de res (lomo)", "qtyPerServing": 0.2 },
+        { "product": "Sal", "qtyPerServing": 0.015 },
+        { "product": "Cebolla larga", "qtyPerServing": 0.02 },
+        { "product": "Papa criolla", "qtyPerServing": 0.1 },
+        { "product": "Arroz blanco", "qtyPerServing": 0.12 },
+        { "product": "Mantequilla", "qtyPerServing": 0.01 }
+      ],
+      "recipe": [
+        "Cubrir el lomo completamente con sal gruesa (costra generosa).",
+        "Envolver en tela de algodón húmeda y amarrar con cabuya.",
+        "Colocar directamente sobre brasas calientes. Cocinar 20 minutos por lado.",
+        "La sal crea una costra que sella los jugos. La tela protege la carne.",
+        "Retirar, romper la costra de sal, cortar en rodajas gruesas.",
+        "Servir con papas criollas en mantequilla y arroz."
+      ]
+    }
+  ]
+}

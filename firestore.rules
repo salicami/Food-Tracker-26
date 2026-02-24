@@ -1,0 +1,142 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    function isAuth() { return request.auth != null; }
+    function userRole() {
+      return get(/databases/$(database)/documents/users/$(request.auth.uid)).data.role;
+    }
+    function userConsent() {
+      return get(/databases/$(database)/documents/users/$(request.auth.uid)).data.dataConsent;
+    }
+    function isAdmin()  { return isAuth() && userRole() == 'admin'; }
+    function isStaff()  { return isAuth() && userRole() in ['admin', 'instructor']; }
+    function isRole(r)  { return isAuth() && userRole() == r; }
+    function ok()       { return userConsent() == true; }
+
+    // ========== USERS ==========
+    match /users/{uid} {
+      allow get: if isAuth() && request.auth.uid == uid;
+      allow get: if isAdmin();
+      allow list: if isStaff();
+
+      allow create: if isAdmin();
+      allow update: if isAuth() && request.auth.uid == uid
+        && request.resource.data.diff(resource.data).affectedKeys()
+            .hasOnly(['displayName','phone','dataConsent','dataConsentDate']);
+      allow update: if isAdmin();
+      allow delete: if false;
+    }
+
+    // ========== PRODUCTS ==========
+    match /products/{pid} {
+      allow read: if isAuth() && ok();
+      allow create: if isAdmin() && ok();
+      allow update: if isAdmin() && ok();
+      // Proveedor: cost only
+      allow update: if isRole('proveedor') && ok()
+        && request.resource.data.diff(resource.data).affectedKeys()
+            .hasOnly(['cost','updatedAt','updatedBy']);
+      // Staff: stock fields (for transactions)
+      allow update: if isStaff() && ok();
+      allow delete: if false;
+    }
+
+    // ========== PRODUCT REQUESTS ==========
+    match /product_requests/{rid} {
+      allow read: if isStaff();
+      allow create: if isStaff() && ok()
+        && request.resource.data.requestedBy == request.auth.uid;
+      allow update: if isAdmin();
+      allow delete: if isAdmin();
+    }
+
+    // ========== INVENTORY MOVEMENTS ==========
+    match /inventory_movements/{mid} {
+      allow read: if isStaff();
+      allow read: if isRole('aprendiz') && ok();
+      allow create: if isStaff() && ok()
+        && request.resource.data.createdBy == request.auth.uid;
+      allow update, delete: if false;
+    }
+
+    // ========== MENU ORDERS ==========
+    match /menu_orders/{oid} {
+      allow read: if isStaff();
+      allow create: if isStaff() && ok()
+        && request.resource.data.instructorId == request.auth.uid;
+      allow update: if isAdmin();
+      allow update: if isAuth() && ok()
+        && resource.data.instructorId == request.auth.uid
+        && request.resource.data.status == 'cancelada';
+      allow delete: if false;
+    }
+
+    // ========== MENU PROPOSALS ==========
+    match /menu_proposals/{pid} {
+      allow read: if isStaff();
+      allow create: if isStaff() && ok()
+        && request.resource.data.proposedBy == request.auth.uid;
+      allow update: if isAdmin();
+      allow delete: if isAdmin();
+    }
+
+    // ========== COURSES ==========
+    match /courses/{cid} {
+      allow read: if isAuth() && ok();
+      allow create: if isAdmin() && ok();
+      allow update: if isAdmin() && ok();
+      allow delete: if isAdmin();
+    }
+
+    // ========== PURCHASE ORDERS (State Machine Visibility) ==========
+    match /purchase_orders/{oid} {
+      // Staff always sees all
+      allow read: if isStaff();
+      // Proveedor: only approved_admin+ AND assigned to them
+      allow read: if isRole('proveedor') && ok()
+        && resource.data.supplierId == request.auth.uid
+        && resource.data.status in ['approved_admin','accepted_vendor','active_for_validation','validated','received'];
+      // Aprendiz: only active_for_validation
+      allow read: if isRole('aprendiz') && ok()
+        && resource.data.status in ['active_for_validation'];
+
+      allow create: if isAdmin() && ok();
+      allow update: if isAdmin() && ok();
+      // Proveedor can accept/modify only approved_admin orders assigned to them
+      allow update: if isRole('proveedor') && ok()
+        && resource.data.supplierId == request.auth.uid
+        && resource.data.status == 'approved_admin';
+      // Aprendiz can mark as validated (via receptionService)
+      allow update: if isRole('aprendiz') && ok()
+        && resource.data.status == 'active_for_validation';
+      allow delete: if isAdmin();
+    }
+
+    // ========== RECEPTION VALIDATIONS ==========
+    match /reception_validations/{vid} {
+      allow read: if isAuth() && ok();
+      allow create: if isAuth() && ok()
+        && request.resource.data.validatedBy == request.auth.uid;
+      allow update: if isStaff() && ok();
+      allow update: if isAdmin();
+      allow delete: if false;
+    }
+
+    // ========== MENUS ==========
+    match /menus/{mid} {
+      allow read: if isAuth() && ok();
+      allow create: if isAdmin() && ok();
+      allow update: if isAdmin() && ok();
+      allow delete: if isAdmin();
+    }
+
+    // ========== AUDIT LOG ==========
+    match /audit_log/{lid} {
+      allow read: if isAdmin();
+      allow create: if isAuth() && ok()
+        && request.resource.data.userId == request.auth.uid;
+      allow update, delete: if false;
+    }
+  }
+}

@@ -1,0 +1,103 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply min-h-screen;
+  }
+  /* Prevent caret/text-selection on non-editable elements */
+  div, span, p, h1, h2, h3, h4, h5, h6, button, a, nav, aside, header, footer, main, section {
+    -webkit-user-select: none;
+    user-select: none;
+    cursor: default;
+  }
+  /* Allow selection in actual editable and content elements */
+  input, select, textarea {
+    -webkit-user-select: text;
+    user-select: text;
+    cursor: text;
+    @apply rounded-lg border border-cream-400 bg-white px-3 py-2 text-sm
+           focus:border-brand-400 focus:outline-none focus:ring-2 focus:ring-brand-200
+           transition-colors;
+  }
+  a, button {
+    cursor: pointer;
+  }
+  /* Allow text selection inside tables, code, and content areas */
+  td, th, code, pre, details, .selectable {
+    -webkit-user-select: text;
+    user-select: text;
+    cursor: text;
+  }
+  label {
+    @apply block text-sm font-medium text-gray-700 mb-1;
+    cursor: default;
+  }
+}
+
+@layer utilities {
+  @keyframes slide-in {
+    from { transform: translateX(100%); opacity: 0; }
+    to { transform: translateX(0); opacity: 1; }
+  }
+  .animate-slide-in {
+    animation: slide-in 0.3s ease-out;
+  }
+}
+
+@layer components {
+  .btn {
+    @apply inline-flex items-center gap-2 rounded-lg px-4 py-2 text-sm font-medium
+           transition-colors focus:outline-none focus:ring-2 focus:ring-offset-2
+           disabled:opacity-50 disabled:cursor-not-allowed;
+  }
+  .btn-primary {
+    @apply btn bg-brand-500 text-white hover:bg-brand-600 focus:ring-brand-400;
+  }
+  .btn-secondary {
+    @apply btn bg-cream-200 text-gray-700 hover:bg-cream-300 focus:ring-cream-400;
+  }
+  .btn-danger {
+    @apply btn bg-red-500 text-white hover:bg-red-600 focus:ring-red-400;
+  }
+  .btn-sm {
+    @apply px-3 py-1.5 text-xs;
+  }
+  .card {
+    @apply rounded-xl bg-white border border-cream-300 p-6 shadow-sm;
+  }
+  .badge {
+    @apply inline-flex items-center rounded-full px-2.5 py-0.5 text-xs font-medium;
+  }
+  .badge-green {
+    @apply badge bg-brand-100 text-brand-700;
+  }
+  .badge-red {
+    @apply badge bg-red-100 text-red-700;
+  }
+  .badge-yellow {
+    @apply badge bg-yellow-100 text-yellow-800;
+  }
+  .badge-gray {
+    @apply badge bg-gray-100 text-gray-600;
+  }
+  .badge-blue {
+    @apply badge bg-blue-100 text-blue-700;
+  }
+  .table-base {
+    @apply w-full text-sm text-left;
+  }
+  .table-base thead {
+    @apply bg-cream-200 text-gray-600 uppercase text-xs;
+  }
+  .table-base th {
+    @apply px-4 py-3 font-medium;
+  }
+  .table-base td {
+    @apply px-4 py-3 border-t border-cream-200;
+  }
+  .table-base tbody tr:hover {
+    @apply bg-cream-50;
+  }
+}
